@@ -1,3 +1,10 @@
+Thursday, 3 December
+
+* Discussed the division of responsibilities for the final presentation and who will create each section
+* Set up a shared Google Slides presentation for everyone to collaborate on
+* Identified any missing parts for final project submission
+* Clarified what group theme entails: what we initially chose and how it has developed through our research
+
 Tuesday, 29 September
 
 * Discussed individual collection ideas  
