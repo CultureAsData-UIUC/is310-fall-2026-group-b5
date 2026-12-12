@@ -18,7 +18,7 @@ Hi! This is my final project folder. It has the dataset I made, my audit of an e
 | `notebooks/audit_kaggle.ipynb` | My audit of the Kaggle dataset |
 | `images/` | Charts used in my essay |
 
-If you want to rerun everything, you'll need pandas and matplotlib (plus Jupyter for the notebook):
+If you want to rerun everything, you'll need pandas, matplotlib, and scikit-learn (plus Jupyter for the notebook):
 
 ```
 cd code
@@ -116,7 +116,7 @@ Please use this data to study how colleges talk about student technology use, no
 
 For my audit, I looked at the Kaggle *Student Productivity & Digital Distraction Dataset* (by Mansehaj Preet, CC0, 20,000 rows, 18 columns). All the details are in [notebooks/audit_kaggle.ipynb](notebooks/audit_kaggle.ipynb), and every claim I checked is in [data/audit_evidence_log.csv](data/audit_evidence_log.csv). Here's what I found:
 
-- The Kaggle page says the data is synthetic (made with Python), and the data matches that, because none of the columns are related to each other.
+- The Kaggle page says the data is synthetic (made with Python), and the data is consistent with that, since almost none of the columns are related to each other. That alone doesn't prove it, but it fits.
 - I figured out the formula for `productivity_score`, and it matches all 20,000 rows: `4*study + 2.5*sleep - 1.5*phone + 0.15*attendance - stress + 0.3*focus`, rescaled to 0 to 100. The surprising part is that **social media, YouTube, and gaming hours don't count at all**, even though the dataset is named for digital distraction!
 - `final_grade` isn't related to any other column, not even study hours.
 - `student_id` just counts from 1 to 20,000.
@@ -133,6 +133,6 @@ Junco, R. (2012). The relationship between frequency of Facebook use, participat
 
 Khalil, E. (2026). *A Multidimensional Integrated Dataset of Behavioral and Performance for Academic Student* (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/hy72mnwt28.2
 
-Preet, M. (n.d.). *Student Productivity & Digital Distraction Dataset* [Data set]. Kaggle. https://www.kaggle.com/datasets/sehaj1104/student-productivity-and-digital-distraction-dataset (CC0; accessed December 8, 2026)
+Preet, M. (n.d.). *Student Productivity & Digital Distraction Dataset* [Data set]. Kaggle. https://www.kaggle.com/datasets/sehaj1104/student-productivity-and-digital-distraction-dataset (CC0; accessed November 20, 2026)
 
 Rawson, K., & Muñoz, T. (2019). Against cleaning. In M. K. Gold & L. F. Klein (Eds.), *Debates in the digital humanities 2019* (pp. 279–292). University of Minnesota Press. https://doi.org/10.5749/j.ctvg251hk.26

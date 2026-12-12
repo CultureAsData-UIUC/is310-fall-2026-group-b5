@@ -88,6 +88,6 @@ Junco, R. (2012). The relationship between frequency of Facebook use, participat
 
 Khalil, E. (2026). *A multidimensional integrated dataset of behavioral and performance for academic student* (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/hy72mnwt28.2
 
-Preet, M. (n.d.). *Student productivity & digital distraction dataset* [Data set]. Kaggle. Retrieved December 8, 2026, from https://www.kaggle.com/datasets/sehaj1104/student-productivity-and-digital-distraction-dataset
+Preet, M. (n.d.). *Student productivity & digital distraction dataset* [Data set]. Kaggle. Retrieved November 20, 2026, from https://www.kaggle.com/datasets/sehaj1104/student-productivity-and-digital-distraction-dataset
 
 Rawson, K., & Muñoz, T. (2019). Against cleaning. In M. K. Gold & L. F. Klein (Eds.), *Debates in the digital humanities 2019* (pp. 279–292). University of Minnesota Press. https://doi.org/10.5749/j.ctvg251hk.26

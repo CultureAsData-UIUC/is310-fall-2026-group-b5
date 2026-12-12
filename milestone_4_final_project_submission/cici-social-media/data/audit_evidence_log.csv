@@ -1,5 +1,5 @@
 claim,source,evidence,status
-Data is synthetic,Kaggle page,Columns are unrelated to each other,confirmed
+Data is synthetic,Kaggle page,Page says it was generated with Python; near-zero correlations fit that,consistent with documentation
 "20,000 rows, 18 columns, no missing values",Kaggle page,Checked in section 1,confirmed
 student_id identifies a student,Column name,"It just counts 1 to 20,000",not supported
 Covers U.S. university students,Our group scope,No country or school column,not supported

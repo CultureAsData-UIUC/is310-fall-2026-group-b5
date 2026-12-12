@@ -1,27 +1,27 @@
-item_id,boundary_rule,rule_dimension,coding_note,review_status
-I001,alerts sorted by who needs to reach you,notifications,Boundary is drawn by which alerts get through,draft
-I002,presence of another person curbs checking,physical_setting,Boundary depends on who is in the room,draft
-I003,short scheduled breaks are acceptable,timing,Use is fine during scheduled breaks,draft
-I006,phone is acceptable when used for coursework apps,purpose_activity,Same device is fine when the activity is coursework,draft
-I008,phone timer is fine unless it distracts you,self_judgment,The student decides whether it distracts them,draft
-I010,check-ins allowed between study blocks,timing,Use is fine between study blocks,draft
-I014,phone used as a study tool,purpose_activity,Phone counts as productive when used to study,draft
-I016,study blocks with the phone away,physical_setting,Where the phone is during study,draft
-I018,depends on whether the technology is used to study,purpose_activity,Activity decides the framing,draft
-I023,"breaks are fine, focused work is not",timing,Use is fine on breaks but not during focused work,draft
-I025,"long, focused sessions",timing,Structure of the study session,draft
-I026,time of semester,timing,Boundary shifts across the semester,draft
-I027,what you do on a break matters,purpose_activity,Activity during the break decides it,draft
-I028,excess,amount,Only excessive use is a problem,draft
-I029,"reduction, not abstinence",amount,Use less rather than quit,draft
-I030,intentional use,intention,Intentional use is acceptable,draft
-I033,time of day,timing,Boundary depends on time of day,draft
-I034,purposeful use versus filling time,intention,Purposeful use versus filling time; could also be purpose_activity,draft
-I035,intentionality,intention,Intentional use is acceptable,draft
-I040,profile must look professional,self_presentation,Productive only if the profile looks professional,draft
-I041,platform and goal,purpose_activity,Goal named alongside platform; could also be platform,draft
-I046,the platform determines the purpose,platform,Platform decides whether use is professional or social,draft
-I048,professional conduct,self_presentation,Productive only with professional conduct,draft
-I050,content must look professional,self_presentation,Productive only if content looks professional,draft
-I058,personal preference,self_judgment,Depends on the student's own preference,draft
-I064,verification and safety,safety,Depends on verifying accounts and staying safe,draft
+item_id,boundary_rule,rule_dimension,coding_note
+I001,alerts sorted by who needs to reach you,notifications,Boundary is drawn by which alerts get through
+I002,presence of another person curbs checking,physical_setting,Boundary depends on who is in the room
+I003,short scheduled breaks are acceptable,timing,Use is fine during scheduled breaks
+I006,phone is acceptable when used for coursework apps,purpose_activity,Same device is fine when the activity is coursework
+I008,phone timer is fine unless it distracts you,self_judgment,The student decides whether it distracts them
+I010,check-ins allowed between study blocks,timing,Use is fine between study blocks
+I014,phone used as a study tool,purpose_activity,Phone counts as productive when used to study
+I016,study blocks with the phone away,physical_setting,Where the phone is during study
+I018,depends on whether the technology is used to study,purpose_activity,Activity decides the framing
+I023,"breaks are fine, focused work is not",timing,Use is fine on breaks but not during focused work
+I025,"long, focused sessions",timing,Structure of the study session
+I026,time of semester,timing,Boundary shifts across the semester
+I027,what you do on a break matters,purpose_activity,Activity during the break decides it
+I028,excess,amount,Only excessive use is a problem
+I029,"reduction, not abstinence",amount,Use less rather than quit
+I030,intentional use,intention,Intentional use is acceptable
+I033,time of day,timing,Boundary depends on time of day
+I034,purposeful use versus filling time,intention,Purposeful use versus filling time; could also be purpose_activity
+I035,intentionality,intention,Intentional use is acceptable
+I040,profile must look professional,self_presentation,Productive only if the profile looks professional
+I041,platform and goal,purpose_activity,Goal named alongside platform; could also be platform
+I046,the platform determines the purpose,platform,Platform decides whether use is professional or social
+I048,professional conduct,self_presentation,Productive only with professional conduct
+I050,content must look professional,self_presentation,Productive only if content looks professional
+I058,personal preference,self_judgment,Depends on the student's own preference
+I064,verification and safety,safety,Depends on verifying accounts and staying safe
