@@ -38,7 +38,7 @@ for c in [c for c in REQUIRED if c in df.columns]:
     if blanks:
         problems.append(f"Blank values in '{c}' at rows {[b + 2 for b in blanks]} (CSV line numbers)")
 
-# 2. controlled vocabularies (check both the draft label and your reviewed label)
+# 2. controlled vocabularies
 for c, ok in ALLOWED.items():
     bad = df[~df[c].isin(ok)]
     if len(bad):
@@ -57,7 +57,7 @@ bad_url = df[~df["url"].str.startswith(("http://", "https://"))]
 if len(bad_url):
     problems.append(f"Non-URL values in url: {bad_url['item_id'].tolist()}")
 
-# 4. paraphrase hygiene: flag quotation marks and very long passages
+# 4. flag quotation marks and very long passages
 quoted = df[df["passage_paraphrase"].str.contains('["\u201c\u201d]', regex=True)]
 if len(quoted):
     problems.append(f"Passages containing quotation marks (should be paraphrase): {quoted['item_id'].tolist()}")

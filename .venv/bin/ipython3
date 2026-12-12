@@ -1,0 +1,6 @@
+#!/Users/cicizhu/Desktop/is310-fall-2026-group-b5/.venv/bin/python
+import sys
+from IPython import start_ipython
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(start_ipython())

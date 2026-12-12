@@ -1,0 +1,11 @@
+claim,source,evidence,status
+Data is synthetic,Kaggle page,Columns are unrelated to each other,confirmed
+"20,000 rows, 18 columns, no missing values",Kaggle page,Checked in section 1,confirmed
+student_id identifies a student,Column name,"It just counts 1 to 20,000",not supported
+Covers U.S. university students,Our group scope,No country or school column,not supported
+productivity_score is a weighted formula,Kaggle page,"My formula matches all 20,000 rows",confirmed
+Social media affects productivity,Dataset title,Social media has weight 0,not supported
+final_grade is connected to habits,Kaggle description,Not related to any column,not supported
+Mendeley dataset uses this data,Mendeley page,Listed as one of three sources,confirmed
+Mendeley matched rows to real students by ID,Mendeley description,IDs are row numbers; files not downloaded,plausible
+Mendeley says the data is synthetic,Mendeley page,Not mentioned,not supported
