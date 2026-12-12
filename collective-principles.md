@@ -81,10 +81,6 @@ We compared our findings in meetings and while making our December 8 presentatio
 
 **Limits or disagreement:** Paraphrasing protects people but makes it harder for others to check our labels against the original wording.
 
-## Contributions
-
-Cici Zhu drafted this document based on the principles our group agreed on for the December 8 presentation, with help from an AI assistant (Claude). *[Tergel, Allison, and Shreya: add what you reviewed or revised.]* Our meetings and division of labor are in [group-work-log.md](group-work-log.md).
-
 ## References
 
 Bowker, G. C., & Star, S. L. (1999). *Sorting things out: Classification and its consequences*. MIT Press.
