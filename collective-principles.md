@@ -1,5 +1,5 @@
 # Student Habits and Academic Performance: Collective Principles for Working With Student Behavior and Performance Data
-
+ 
 **Group:** B5  
 **Contributors:** Tergel Myagmarsaikhan, Cici Zhu, Allison Qiu, Shreya Achar  
 **Repository:** https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b5
@@ -80,10 +80,6 @@ We compared our findings in meetings and while making our December 8 presentatio
 **Recommended practice:** Keep a README with your decisions, limitations, and AI use. Paraphrase instead of quoting students, and don't include identifying details you don't need.
 
 **Limits or disagreement:** Paraphrasing protects people but makes it harder for others to check our labels against the original wording.
-
-## Contributions
-
-Cici Zhu drafted this document based on the principles our group agreed on for the December 8 presentation, with help from an AI assistant (Claude). *[Tergel, Allison, and Shreya: add what you reviewed or revised.]* Our meetings and division of labor are in [group-work-log.md](group-work-log.md).
 
 ## References
 
