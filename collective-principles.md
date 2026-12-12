@@ -1,5 +1,5 @@
 # Student Habits and Academic Performance: Collective Principles for Working With Student Behavior and Performance Data
-
+ 
 **Group:** B5  
 **Contributors:** Tergel Myagmarsaikhan, Cici Zhu, Allison Qiu, Shreya Achar  
 **Repository:** https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b5
