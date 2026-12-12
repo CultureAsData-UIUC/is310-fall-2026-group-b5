@@ -75,6 +75,9 @@ College advice almost never just says "use social media less." It says when, why
 - **License and reuse conditions:** My dataset, code, and writing follow the repository license. The Kaggle data is CC0. Please use my dataset to study how colleges talk about social media, not as proof of what students actually do, and don't republish the original pages' text.
 - **Suggested citation:** Zhu, C. (2026). *How U.S. colleges frame social media (productive vs distracting)* [Data set and data essay]. IS 310 Culture As Data, Group B5, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b5
 
+## AI Use Disclosure
+I used Claude to help with organizing my dataset, errors in my Python code, and revisions to my essay.
+
 ## Works Cited
 
 Feng, S., Wong, Y. K., Wong, L. Y., & Hossain, L. (2019). The Internet and Facebook usage on academic distraction of college students. *Computers & Education, 134*, 41–49. https://doi.org/10.1016/j.compedu.2019.02.005
