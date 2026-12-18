@@ -50,7 +50,7 @@ This log records our meetings, decisions, and who did what. It replaces `group-d
 
 | Person | Individual project | Shared work |
 |---|---|---|
-| Tergel Myagmarsaikhan | Gaming dataset (43 passages) and audit of Kaggle *Gaming vs Academic Performance* | Updated the discussion log (Oct 8); presentation slides *[confirm]* |
+| Tergel Myagmarsaikhan | Gaming dataset (43 passages) and audit of Kaggle *Gaming vs Academic Performance* | Updated the discussion log (Oct 8) and prepared the shared cultural data type and gaming slides |
 | Cici Zhu | Social media dataset (64 passages) and audit of Kaggle *Student Productivity & Digital Distraction Dataset* | Set up milestone folders and the discussion log; merged feedback pull requests; presentation slides; drafted the README, collective principles, and work log |
 | Allison Qiu | Audit of CMU *Nightly Sleep Time and GPA* dataset | Created `planning.md`; updated the discussion log (Dec 3); presentation slides *[confirm]* |
 | Shreya | Mental health dataset (50 passages from college websites) and audit of Kaggle *University Students Mental Health* | Presentation slides *[confirm]* |

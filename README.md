@@ -25,7 +25,7 @@ Full version: [collective-principles.md](collective-principles.md)
 
 | Project | Author | Data essay | Custom dataset | Audit |
 |---|---|---|---|---|
-| Gaming | Tergel Myagmarsaikhan | *[link]* | *[link]* | Kaggle *Gaming vs Academic Performance* |
+| Gaming | Tergel Myagmarsaikhan | [data-essay.qmd](milestone_4_final_project_submission/tergel-gaming/data-essay.qmd) | [items.csv](milestone_4_final_project_submission/tergel-gaming/items.csv) | [Kaggle *Gaming vs Academic Performance*](milestone_4_final_project_submission/tergel-gaming/gaming-data-audit.ipynb) |
 | Social media | Cici Zhu | [data-essay.qmd](milestone_4_final_project_submission/cici-social-media/data-essay.qmd) | [items.csv](milestone_4_final_project_submission/cici-social-media/data/items.csv) | [Kaggle *Student Productivity & Digital Distraction*](milestone_4_final_project_submission/cici-social-media/notebooks/audit_kaggle.ipynb) |
 | Sleep | Allison Qiu | *[link]* | *[link]* | CMU *Nightly Sleep Time and GPA* (634 first-years, 3 U.S. universities, Fitbit data) |
 | Mental health | Shreya Achar | [data-essay.qmd](milestone_4_final_project_submission/shreya-mental-health/data-essay.qmd) | [student_mental_health.csv](milestone_4_final_project_submission/shreya-mental-health/data/student_mental_health.csv) | Kaggle *University Students Mental Health* |
