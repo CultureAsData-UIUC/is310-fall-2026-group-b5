@@ -28,8 +28,8 @@ The interpretive step was the `verification_status` column. Rather than trusting
 
 | Status | Fields | Meaning |
 |---|---|---|
-| `documented_and_checked` | 7 | The documentation explains the field and the data matches it |
-| `partly_documented` | 5 | Some of the construction isn't explained or depends on sources I couldn't read |
+| `documented_and_checked` | 6 | The documentation explains the field and the data matches it |
+| `partly_documented` | 6 | Some of the construction isn't explained or depends on sources I couldn't read |
 | `documented_not_checkable` | 1 | Documented, but nothing in the file can confirm it |
 | `contradicts_documentation` | 2 | The data disagrees with the documentation |
 
@@ -93,7 +93,7 @@ The variable audit marks what I couldn't verify, including the exact tracking da
 
 The demographic fields also reflect decisions about how to group people. The race field describes students' parents and combines White and Asian ancestry into one category, while the gender field uses two institution-reported categories. I documented those choices without comparing students by demographic group or highlighting unusual combinations of attributes, since participant IDs alone can't guarantee anonymity.
 
-I used Claude (Anthropic) to help with this project. Claude drafted the variable audit rows from the CMU repository page and the PNAS methods and extended my audit script to check all 634 records and treat blank cells as missing. Claude also wrote an initial draft of this essay from my files and the script's output, which gave me a framework and an idea of how to frame my argument. I then rewrote most of the essay in my own words, including the course-units paragraph, where I explain how course units represent only part of academic workload and leave out things like deadlines, exams and work shifts. I compared the tracking coverage counts in this essay and my presentation slide with the saved audit output, and checked which counts came from the 75-record sample and which came from the full 634-record dataset. I also compared the full-dataset output with the original paper and confirmed the average of 6 hours 37 minutes of nightly sleep and that about 21% of students averaged under six hours.
+I wrote the first draft of this essay and used Claude (Anthropic) and ChatGPT (OpenAI) for feedback on my argument, organization and wording. Claude also drafted a version of the essay during this project, and parts of the opening sections still use its wording. Claude helped draft entries for the variable audit and extend my Python script to check all 634 records. I checked the sleep-tracking coverage counts against the saved audit output and compared two full-dataset results with the original paper: average nightly sleep and the percentage of students who averaged under six hours.
 
 ## Conclusion
 
