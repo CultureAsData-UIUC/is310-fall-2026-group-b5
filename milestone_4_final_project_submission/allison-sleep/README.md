@@ -13,10 +13,12 @@ This project documents and audits *Nightly Sleep Time and GPA in First-Year Coll
 | `data/cmu-sleep.csv` | The original CMU dataset, unchanged |
 | `data/cmu_sleep_audit_75.csv` | My Milestone 2 sample of 75 records with seven added audit columns, kept for comparison |
 | `code/audit_script.py` | Audits all 634 records and checks the 75-record sample |
-| [`notebooks/audit_notebook.ipynb`](notebooks/audit_notebook.ipynb) | Runs the audit script and points to the coverage and course-units results |
+| [`notebooks/audit_notebook.ipynb`](notebooks/audit_notebook.ipynb) | Runs the audit script, points to the coverage and course-units results, and checks the variable audit against the CMU file and the essay |
 | `output/audit_output.txt` | Saved output of the script, used in the essay |
 
 ## Custom dataset: `cmu_variable_audit.csv`
+
+**Why one row per field:** my Milestone 2 dataset was a 75-record sample with seven added audit columns, but four of those columns had the same value in every row. They described the dataset, not the students. Following instructor feedback, I made the variables the records instead. The structure follows the idea of a datasheet (Gebru et al., 2021): documentation of how and why a dataset was made, here written from a user's side rather than by its creators.
 
 **Format:** CSV, UTF-8, one row per field of `cmu-sleep.csv` (15 rows). I chose CSV because every row has the same fields and the file opens in any tool. Longer text cells are quoted.
 
@@ -60,10 +62,10 @@ The script never changes the CSV files. It converts blank and whitespace-only ce
 
 ### Notebook
 
-[`notebooks/audit_notebook.ipynb`](notebooks/audit_notebook.ipynb) runs the same script, so its results always match the script's. It checks the report against `output/audit_output.txt` and shows where to find the full-dataset coverage counts and the `term_units` missingness by study. It needs Jupyter as well as pandas (`pip install pandas jupyter`). To run it from a clean kernel, open it from the `notebooks/` folder and choose **Kernel → Restart Kernel and Run All Cells**, or run this from this folder:
+[`notebooks/audit_notebook.ipynb`](notebooks/audit_notebook.ipynb) runs the same script, so its results always match the script's. It checks the report against `output/audit_output.txt` and shows where to find the full-dataset coverage counts and the `term_units` missingness by study. It also checks the custom dataset: one row per CMU column, no blank cells, only the four documented statuses, and status counts that match the essay's table. It needs Jupyter as well as pandas (`pip install pandas jupyter`). To run it from a clean kernel, open it from the `notebooks/` folder and choose **Kernel → Restart Kernel and Run All Cells**, or run this from this folder:
 
 ```bash
-jupyter nbconvert --to notebook --execute notebooks/audit_notebook.ipynb --output audit_notebook.ipynb
+python3 -m nbconvert --to notebook --execute notebooks/audit_notebook.ipynb --output audit_notebook.ipynb
 ```
 
 ## Reuse
@@ -82,5 +84,7 @@ I wrote the first draft and used Claude and ChatGPT for revision feedback. I kep
 ## References
 
 Creswell, J. D., et al. (2023). Nightly sleep duration predicts grade point average in the first year of college. *PNAS, 120*(8), e2209123120. https://doi.org/10.1073/pnas.2209123120
+
+Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2021). Datasheets for datasets. *Communications of the ACM, 64*(12), 86–92. https://doi.org/10.1145/3458723
 
 Zheng, S. (2023). *Nightly sleep time and GPA in first-years*. CMU S&DS Data Repository. https://cmustatistics.github.io/data-repository/psychology/cmu-sleep.html
