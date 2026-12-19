@@ -40,11 +40,12 @@ This log records our meetings, decisions, and who did what. It replaces `group-d
 - Identified missing parts for the final submission.
 - Clarified what our group theme means now: how student life is measured and defined, not which habits cause grades.
 
-**Tuesday, December 8: Milestone 3 presentation**
-- Presented our projects, shared findings, and draft principles to the class. *[Add any feedback we received.]*
-- **Decision:** Cici drafts the group README, collective principles, and this work log. Everyone puts their final folder inside `milestone_4_final_project_submission/`.
+**Monday, December 7**
+- Met to practice the final presentation.
 
-*[Add any meetings between December 8 and the final submission.]*
+**Tuesday, December 8: Milestone 3 presentation**
+- Presented our projects, shared findings, and draft principles to the class. We didn't receive any feedback on the presentation.
+- **Decision:** Cici drafts the group README, collective principles, and this work log. Everyone puts their final folder inside `milestone_4_final_project_submission/`.
 
 ## Division of labor
 
