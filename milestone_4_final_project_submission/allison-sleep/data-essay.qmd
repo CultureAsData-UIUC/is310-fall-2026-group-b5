@@ -103,7 +103,7 @@ I started with a question about why students stay up late, and I ended up spendi
 
 - **Group repository:** [CultureAsData-UIUC/is310-fall-2026-group-b5](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b5)
 - **Custom dataset:** [data/cmu_variable_audit.csv](data/cmu_variable_audit.csv)
-- **Notebook and code:** [code/audit_script.py](code/audit_script.py), with its saved output in [output/audit_output.txt](output/audit_output.txt)
+- **Notebook and code:** [notebooks/audit_notebook.ipynb](notebooks/audit_notebook.ipynb), which runs [code/audit_script.py](code/audit_script.py) and checks it against the saved output in [output/audit_output.txt](output/audit_output.txt)
 - **Documentation:** [README.md](README.md)
 - **License and reuse conditions:** My variable audit, code and writing follow the repository's CC BY 4.0 license. The CMU data ([data/cmu-sleep.csv](data/cmu-sleep.csv)) comes from the CMU S&DS Data Repository, which doesn't state a license, so check its terms before reusing it. Don't try to identify participants, and don't treat the GPA relationship as causal.
 - **Suggested citation:** Qiu, A. (2026). *CMU sleep and GPA variable audit* [Data set and data essay]. IS 310 Culture As Data, Group B5, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b5
