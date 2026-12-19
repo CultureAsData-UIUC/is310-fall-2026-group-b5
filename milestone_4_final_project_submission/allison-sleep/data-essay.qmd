@@ -106,18 +106,18 @@ I started with a question about why students stay up late, and I ended up spendi
 - **Notebook and code:** [notebooks/audit_notebook.ipynb](notebooks/audit_notebook.ipynb), which runs [code/audit_script.py](code/audit_script.py) and checks it against the saved output in [output/audit_output.txt](output/audit_output.txt)
 - **Documentation:** [README.md](README.md)
 - **License and reuse conditions:** My variable audit, code and writing follow the repository's CC BY 4.0 license. The CMU data ([data/cmu-sleep.csv](data/cmu-sleep.csv)) comes from the CMU S&DS Data Repository, which doesn't state a license, so check its terms before reusing it. Don't try to identify participants, and don't treat the GPA relationship as causal.
-- **Suggested citation:** Qiu, A. (2026). *CMU sleep and GPA variable audit* [Data set and data essay]. IS 310 Culture As Data, Group B5, University of Illinois Urbana-Champaign. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b5
+- **Suggested citation:** Qiu, A. (2026). *CMU sleep and GPA variable audit* [Data set and data essay]. IS 310 Culture As Data, Group B5, University of Illinois Urbana-Champaign. <https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b5>
 
 ## Works Cited
 
-Creswell, J. D., Tumminia, M. J., Price, S., Sefidgar, Y., Cohen, S., Ren, Y., Brown, J., Dey, A. K., Dutcher, J. M., Villalba, D., Mankoff, J., Xu, X., Creswell, K., Doryab, A., Mattingly, S., Striegel, A., Hachen, D., Martinez, G., & Lovett, M. C. (2023). Nightly sleep duration predicts grade point average in the first year of college. *Proceedings of the National Academy of Sciences, 120*(8), e2209123120. https://doi.org/10.1073/pnas.2209123120
+Creswell, J. D., Tumminia, M. J., Price, S., Sefidgar, Y., Cohen, S., Ren, Y., Brown, J., Dey, A. K., Dutcher, J. M., Villalba, D., Mankoff, J., Xu, X., Creswell, K., Doryab, A., Mattingly, S., Striegel, A., Hachen, D., Martinez, G., & Lovett, M. C. (2023). Nightly sleep duration predicts grade point average in the first year of college. *Proceedings of the National Academy of Sciences, 120*(8), e2209123120. <https://doi.org/10.1073/pnas.2209123120>
 
-de Zambotti, M., Cellini, N., Goldstone, A., Colrain, I. M., & Baker, F. C. (2019). Wearable sleep technology in clinical and research settings. *Medicine & Science in Sports & Exercise, 51*(7), 1538–1557. https://doi.org/10.1249/MSS.0000000000001947
+de Zambotti, M., Cellini, N., Goldstone, A., Colrain, I. M., & Baker, F. C. (2019). Wearable sleep technology in clinical and research settings. *Medicine & Science in Sports & Exercise, 51*(7), 1538–1557. <https://doi.org/10.1249/MSS.0000000000001947>
 
-Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2021). Datasheets for datasets. *Communications of the ACM, 64*(12), 86–92. https://doi.org/10.1145/3458723
+Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2021). Datasheets for datasets. *Communications of the ACM, 64*(12), 86–92. <https://doi.org/10.1145/3458723>
 
-Gitelman, L., & Jackson, V. (2013). Introduction. In L. Gitelman (Ed.), *"Raw data" is an oxymoron* (pp. 1–14). MIT Press. https://doi.org/10.7551/mitpress/9302.003.0002
+Gitelman, L., & Jackson, V. (2013). Introduction. In L. Gitelman (Ed.), *"Raw data" is an oxymoron* (pp. 1–14). MIT Press. <https://doi.org/10.7551/mitpress/9302.003.0002>
 
-Rawson, K., & Muñoz, T. (2019). Against cleaning. In M. K. Gold & L. F. Klein (Eds.), *Debates in the digital humanities 2019* (pp. 279–292). University of Minnesota Press. https://doi.org/10.5749/j.ctvg251hk.26
+Rawson, K., & Muñoz, T. (2019). Against cleaning. In M. K. Gold & L. F. Klein (Eds.), *Debates in the digital humanities 2019* (pp. 279–292). University of Minnesota Press. <https://doi.org/10.5749/j.ctvg251hk.26>
 
-Zheng, S. (2023, July 25). *Nightly sleep time and GPA in first-years*. CMU Statistics & Data Science Data Repository. https://cmustatistics.github.io/data-repository/psychology/cmu-sleep.html
+Zheng, S. (2023, July 25). *Nightly sleep time and GPA in first-years*. CMU Statistics & Data Science Data Repository. <https://cmustatistics.github.io/data-repository/psychology/cmu-sleep.html>
