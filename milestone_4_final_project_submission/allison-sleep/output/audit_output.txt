@@ -1,0 +1,144 @@
+
+======================================================================
+FULL DATASET (all 634 records): size and studies
+======================================================================
+Records: 634
+study  cohort
+1      lac2       77
+2      uw1       140
+3      uw2       139
+4      nh        147
+5      lac1      131
+
+======================================================================
+FULL DATASET: missing values
+======================================================================
+Missing values pandas finds without cleaning: 0
+Blank or whitespace-only cells: 302
+
+Missing values by column after cleaning:
+demo_race             1
+demo_gender           3
+demo_firstgen         4
+term_units          147
+Zterm_units_ZofZ    147
+Records with at least one missing value: 153
+
+Missing values by study:
+       demo_race  demo_gender  demo_firstgen  term_units  Zterm_units_ZofZ
+study                                                                     
+1              0            1              0           0                 0
+2              0            0              3           0                 0
+3              0            1              0           0                 0
+4              1            0              1         147               147
+5              0            1              0           0                 0
+
+======================================================================
+FULL DATASET: checks against the documentation
+======================================================================
+subject_id values used in more than one study: 82
+Records carrying one of those values: 169
+Repeated (study, subject_id) pairs: 0
+demo_race: undocumented codes -> none
+demo_gender: undocumented codes -> none
+demo_firstgen: undocumented codes -> {'2': 1}
+Smallest frac_nights_with_data: 0.214
+Mean sleep: 397.3 min (6 h 37 min); paper reports 6 h 37 min
+Share averaging under 6 hours: 21.0% (paper: 21%)
+Share averaging 8 hours or more: 4.6% (paper: 5%)
+
+======================================================================
+FULL DATASET: tracking coverage (my 50% / 80% categories)
+======================================================================
+                     records  percent
+coverage                             
+high (>= 80%)            488     77.0
+moderate (50%-<80%)      109     17.2
+low (<50%)                37      5.8
+
+Coverage by study:
+coverage  high (>= 80%)  moderate (50%-<80%)  low (<50%)
+study                                                   
+1                    51                   24           2
+2                   101                   24          15
+3                   115                   17           7
+4                   125                   18           4
+5                    96                   26           9
+
+Nights each average is based on (window length inferred), by coverage:
+                     min  median  max
+coverage                             
+high (>= 80%)         23    28.0   30
+moderate (50%-<80%)   14    20.0   23
+low (<50%)             6    10.0   14
+
+Average sleep and GPA by coverage:
+                     records  mean_sleep_hours  sd_sleep_hours  mean_term_gpa
+coverage                                                                     
+high (>= 80%)            488              6.68            0.80           3.47
+moderate (50%-<80%)      109              6.38            0.93           3.35
+low (<50%)                37              6.58            1.12           3.42
+
+Do my cutoffs matter? Records in each group under other cutoffs:
+                    high  moderate  low
+high>=80%, low<50%   488       109   37
+high>=90%, low<60%   383       187   64
+high>=70%, low<40%   545        61   28
+
+======================================================================
+FULL DATASET: course load (term_units)
+======================================================================
+       records  with_units  mean   min   max
+study                                       
+1           77          77  48.5  38.0  60.0
+2          140         140  14.1   5.0  18.0
+3          139         139  14.9   8.0  19.0
+4          147           0   NaN   NaN   NaN
+5          131         131  49.8  39.0  73.0
+
+Correlation of term_units with term_gpa within each study:
+study
+1    0.18
+2   -0.05
+3    0.33
+5    0.09
+
+======================================================================
+75-RECORD SAMPLE: checks
+======================================================================
+Records: 75
+study
+1    15
+2    15
+3    15
+4    15
+5    15
+
+Sample records found in the full dataset: 75 of 75
+Sample values match the full dataset: True
+sleep_hours_derived correct: True
+sleep_data_coverage_audit correct: True
+audit_missing_original_fields correct: True
+academic_load_context_available: 1 distinct value(s)
+reason_for_sleep_pattern_available: 1 distinct value(s)
+employment_context_available: 1 distinct value(s)
+audit_note: 1 distinct value(s)
+Note: the sample cannot be recreated because no random seed was saved.
+
+======================================================================
+COMPARISON: 75-record sample vs. full dataset
+======================================================================
+                     sample_records  sample_percent  full_records  full_percent
+high (>= 80%)                    59            78.7           488          77.0
+moderate (50%-<80%)              12            16.0           109          17.2
+low (<50%)                        4             5.3            37           5.8
+                               75-record sample full dataset
+records                                      75          634
+mean sleep (hours)                         6.43         6.62
+mean term GPA                              3.47         3.45
+records with any missing value               17          153
+records missing term_units                   15          147
+
+The sample has 15 records per study, so Study 1 (77 of 634) is overrepresented and Studies 2 to 5 are underrepresented.
+
+Audit check complete.
