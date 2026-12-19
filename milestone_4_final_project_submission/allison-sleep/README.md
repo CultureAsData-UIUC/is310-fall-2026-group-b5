@@ -36,7 +36,7 @@ This project documents and audits *Nightly Sleep Time and GPA in First-Year Coll
 1. **Documentation to working notes:** I read the CMU repository's variable descriptions and the methods section of Creswell et al. (2023). For each field, I noted what each source said.
 2. **Notes to records:** I compared those definitions with the data using `audit_script.py` and recorded agreements, gaps and contradictions in one row per field.
 
-**Limits:** I didn't read the paper's online supplement, so the tracking window lengths (28 to 30 nights) are inferred from the data, and the averaging period for daytime sleep is unconfirmed. These are marked in `open_questions`.
+**Limits:** I couldn't access the paper's online supplement (Table S1 lists each study's tracking dates), so the window lengths (28 to 30 nights) are inferred: for each study, only one length turns every student's fraction into whole nights. The averaging period for daytime sleep is also unconfirmed. Both are marked in `open_questions`.
 
 ## Running the audit
 
@@ -59,7 +59,7 @@ The script never changes the CSV files. It converts blank and whitespace-only ce
 
 ## AI use
 
-I used Claude (Anthropic) to draft the variable audit rows from the CMU page and PNAS methods, extend the audit script, and draft the essay. I checked the numbers by rerunning the script. *[Allison: add what you changed or rejected.]*
+Claude (Anthropic) drafted the variable audit rows from the CMU repository page and the PNAS methods, extended the audit script to check all 634 records and treat blank cells as missing, and drafted the essay. I rewrote the essay's course-units paragraph to explain how course units represent only part of academic workload and leave out things like deadlines, exams and work shifts. I compared the coverage counts in the essay and my slide with `output/audit_output.txt`, checking which came from the 75-record sample and which from the full dataset, and confirmed the full-dataset average (6 h 37 min) and the share under six hours (about 21%) against the original paper.
 
 ## References
 

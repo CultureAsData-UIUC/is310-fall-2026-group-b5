@@ -14,7 +14,7 @@ format:
 
 I'm a night owl. Some nights I stay up because an assignment is due, and some nights I'm just more awake after midnight. I wanted to know whether a dataset could tell those two kinds of late nights apart.
 
-The dataset I chose is *Nightly Sleep Time and GPA in First-Year College Students*, published in Carnegie Mellon's Statistics & Data Science Repository. It has 634 first-year students from Carnegie Mellon, the University of Washington and Notre Dame, who each wore a Fitbit for about a month early in a spring term between 2016 and 2019. The data came out of a PNAS study that found every extra hour of nightly sleep went with about a 0.07 higher end-of-term GPA (Creswell et al., 2023).
+The dataset I chose is *Nightly Sleep Time and GPA in First-Year College Students*, published in Carnegie Mellon's Statistics & Data Science Repository (Zheng, 2023). It has 634 first-year students from Carnegie Mellon, the University of Washington and Notre Dame, who each wore a Fitbit for about a month early in a spring term between 2016 and 2019. The data came out of a PNAS study that found every extra hour of nightly sleep went with about a 0.07 higher end-of-term GPA (Creswell et al., 2023).
 
 Can it tell a deadline night from a night-owl night? No. My argument now is more specific. The CMU file looks like fifteen plain measurements, but each column is the end of a series of decisions: what counts as sleep, which nights count, and what counts as an academic workload. The most important of those decisions don't appear in the file itself. To show this, I made a variable-level dataset documenting every CMU field, and I audited all 634 records against it.
 
@@ -35,21 +35,19 @@ The interpretive step was the `verification_status` column. Rather than trusting
 
 : How well each CMU field's documentation held up {#tbl-status}
 
-The two contradictions were small but real. The repository calls `subject_id` a "unique ID," but 82 ID values appear in more than one study (169 records). An ID is only unique *within* a study. And `demo_firstgen` should only be 0 or 1, but one record is coded 2, which isn't documented anywhere. Neither changes the paper's results, but both show the documentation describes the dataset someone intended, not necessarily the one in the file.
+Two fields had values that the documentation didn't account for. The repository describes `subject_id` as unique, but 82 IDs appear in multiple studies, covering 169 records. Someone working across studies would need the study and the ID together to distinguish participants. I also found one `demo_firstgen` value of 2, although the documented codes are 0 and 1.
 
-Gebru et al. (2021) argue that datasets should come with documentation of how and why they were made. My file is a partial datasheet written from the outside, by a user.
+Gebru et al. (2021) argue that dataset users need documentation about how and why data was made. My variable audit applies that idea from a user's perspective by recording what I could trace back to the original sources and what I still had questions about.
 
 ## Auditing Existing Culture as Data
 
-The CMU repository page was written in 2023 for teaching statistics. It points back to the PNAS paper, which describes five studies run within larger student well-being and health projects, with written consent and review board approval (Creswell et al., 2023). The dataset is a teaching copy of research data, a step removed from the original studies.
-
-My audit asked which decisions sit inside sleep duration and academic workload. My script converts blank cells to missing values, recreates my derived fields for all 634 records, and saves its results to [`output/audit_output.txt`](output/audit_output.txt).
+The CMU repository published this teaching dataset in 2023 and links it to a paper based on five studies conducted within larger student well-being and health projects (Creswell et al., 2023). I focused on sleep duration and course load because both look straightforward in the CSV, even though the methods behind them matter. My script treats whitespace-only entries as missing, recreates the derived fields for all 634 records, and saves the results in [`output/audit_output.txt`](output/audit_output.txt).
 
 ### Example 1: An average of which nights?
 
-`TotalSleepTime` is the average length of each student's "main" sleep episode in minutes. The methods define an episode as at least 20 minutes of sleep, broken by 5 or more awake minutes. The main episode is the longest one starting between noon and the next noon, and everything else counts as daytime sleep (Creswell et al., 2023). If I fall asleep at my desk for an hour at 11 p.m. and then sleep from 3 to 8 a.m., the dataset counts five hours, and the first hour moves to a different column.
+`TotalSleepTime` is the average length, in minutes, of a student's main sleep episode. The researchers used a noon-to-noon window, counting the longest episode that started in that window as main sleep and classifying other episodes as daytime sleep (Creswell et al., 2023). If I fell asleep at my desk at 11 p.m. for an hour and then slept from 3 to 8 a.m., five hours would count toward my main sleep average, while the first hour would be recorded separately.
 
-The average also only includes nights the Fitbit recorded. The `frac_nights_with_data` field shows how many, and the paper kept any student with at least 20% of possible nights, or at least five. My coverage categories (high is 80% or more, low is under 50%) are my own choice, not the researchers'. The windows seem to be 28 to 30 nights long depending on the school, which I inferred from the fractions because the documents I read don't say.
+I used `frac_nights_with_data` to see how much tracking went into each student's average. I set my own thresholds for high, moderate, and low coverage. Since I couldn't verify the exact tracking dates in the supplement, I estimated the window for each study by checking which of three lengths, 28, 29, or 30 nights, turned every student's coverage fraction into a whole number of nights.
 
 | Coverage | Students | Nights averaged (median) | Mean sleep (hours) | SD |
 |---|---|---|---|---|
@@ -59,13 +57,13 @@ The average also only includes nights the Fitbit recorded. The `frac_nights_with
 
 : Full dataset (634 records): sleep averages by tracking coverage {#tbl-coverage}
 
-The 37 low-coverage students' averages come from as few as 6 nights and at most 14, compared with 23 to 30 for high-coverage students. Their averages are also more spread out. Yet in the file, a 6-night average and a 30-night average look exactly the same. The CMU page suggests students forgot the device or the battery died. The data can't say whether a missing night was one spent staying up, sleeping elsewhere or avoiding being tracked, which might be exactly the nights I'd want to know about.
+Using those estimated windows, the 37 low-coverage records had about 6 to 14 nights each, while high-coverage records had about 23 to 30. The low-coverage group also had more variation in average sleep duration. A single value in `TotalSleepTime` gives both groups' averages the same appearance in the file, even though some are based on many more nights. The repository suggests that students may have forgotten to wear or charge their Fitbits, but I can't tell from the file what happened on any particular missing night.
 
-My cutoffs matter too. Moving "high" from 80% to 90% drops that group from 488 to 383 students. My Milestone 2 sample had 59 high, 12 moderate and 4 low, which I confirmed again. Its proportions are close to the full dataset's, but its average sleep was 6.43 hours compared with 6.62. Equal weighting doesn't explain the gap: averaging the five studies equally gives 6.60. The particular 75 students I drew simply slept less, and since I never saved a random seed, nobody can recreate that draw.
+When I raised the high-coverage cutoff from 80% to 90%, the number of records in that group fell from 488 to 383. In my original 75-record sample, I confirmed 59 high-, 12 moderate-, and 4 low-coverage records. The sample averaged 6.43 hours, compared with 6.62 hours across all 634 records. Giving each study equal weight produced an average of 6.60 hours, which suggests that equal weighting alone explains little of the gap. I didn't save a random seed, so the exact draw can't be recreated from the script.
 
 ### Example 2: What a course unit can carry
 
-In Milestone 2, I wrote that the dataset had no workload information. That was wrong: `term_units` records course units, and `Zterm_units_ZofZ` turns them into a score relative to each study. This part of the audit produced my clearest finding.
+In Milestone 2, I wrote that the dataset had no workload information. When I went back through the fields, I found that `term_units` records course units and `Zterm_units_ZofZ` expresses course load relative to each study.
 
 | Study | University | Students | With units | Mean units |
 |---|---|---|---|---|
@@ -77,29 +75,29 @@ In Milestone 2, I wrote that the dataset had no workload information. That was w
 
 : Full dataset (634 records): course units by study {#tbl-units}
 
-Every Notre Dame student is missing course units, and nobody else is. Those blanks are stored as a single space, so pandas reports **zero** missing values in the raw file. After cleaning, there are 302 blank cells across 153 records. The CMU page doesn't mention this at all. Only the PNAS methods explain that "Study 4 did not collect these data," and that Notre Dame's GPAs were computed as unweighted averages of course grades because the registrar didn't provide credits (Creswell et al., 2023). The same GPA column is calculated in two different ways.
+Course units were missing for all 147 Notre Dame students and present for everyone else. Since the file stores blanks as spaces, the default pandas check found zero missing values, while treating whitespace as missing revealed 302 blank cells across 153 records. The paper explains that Study 4 didn't collect course units. It also says that Notre Dame GPAs were calculated as unweighted averages of course grades because the registrar didn't provide course credits (Creswell et al., 2023). That means the GPA column combines values calculated in two ways.
 
-Rawson and Muñoz (2019) argue that "cleaning" data hides the decisions it involves. Here, a cleaning step was what *revealed* a decision. It also forced me to make one of my own and write it down: treat a space as missing.
+Rawson and Muñoz (2019) point out that the word “cleaning” can hide the judgments involved in working with data. In this case, treating a space as missing helped me see that the gap was specific to one study instead of scattered across the file.
 
-Even when units exist, they count enrollment. A unit doesn't record problem sets, studio nights, exams, jobs or how hard a course felt. The Z-score removes even the scale: a Carnegie Mellon student with 48 units and a Washington student with 15 credits can both be "average."
+Even when course units are available, they tell me how many units a student enrolled in, while their actual workload could depend on when assignments were due, how many exams they had, or whether they worked late shifts. Standardizing the units adds another layer. A Carnegie Mellon student taking 48 units and a Washington student taking 15 credits could both be close to average within their own study.
 
 ## What the Datasets Reveal Together
 
-Building the variable audit changed how I read every result. I would have reported "average sleep: 6.62 hours" as a fact about students. Now I read it as the average, across students, of each student's average main-episode length, on nights a wrist device recorded, in a window the researchers chose because it came before midterms. My script reproduced the paper's numbers (6 hours 37 minutes on average, 21% under six hours), so the dataset is consistent with its source, just narrower than its column names suggest.
+Before making the variable audit, I would have reported 6.62 hours as the average amount of sleep students got. Now I can say more precisely that it's an average of students' main sleep episodes on the nights their Fitbits recorded. The full-dataset output also agrees with the paper's reported figures of about 6 hours and 37 minutes per night and about 21% of students averaging under six hours (Creswell et al., 2023).
 
-The two datasets don't join by participant. They join by field name: each row of my variable audit is metadata about one column of the audited data. Gitelman and Jackson (2013) describe "raw data" as an oxymoron, because data is always shaped by the act of collecting it. My variable audit is an attempt to write that shaping down one column at a time.
+The two datasets connect through field names. Each row of the variable audit explains a column in the participant dataset. Gitelman and Jackson (2013) argue that the way data is collected already shapes what it can show. For me, that became clear when I could trace an average back to the definition of a sleep episode and the nights that went into it.
 
 ## Limits, Ethics, and Uncertainty
 
-Several things I couldn't verify are marked in the dataset. I didn't read the paper's supplement, which lists each study's tracking window and how daytime sleep was averaged. So the window lengths are my inference. I also couldn't confirm how parents' race was collected or what the three blank gender values mean. Consumer wearables classify sleep from movement, and they're generally better at detecting sleep than waking moments during the night (de Zambotti et al., 2019). The paper itself estimates Fitbits may undercount sleep by 7 to 67 minutes.
+The variable audit marks what I couldn't verify, including the exact tracking dates, how daytime sleep was averaged, how parental race was collected, and what the three blank gender entries mean. Fitbit measurements also introduce uncertainty. A review of wearable sleep technology discusses how devices can mistake quiet wakefulness for sleep, while the PNAS study cites validation work in which Fitbits underestimated sleep duration (de Zambotti et al., 2019; Creswell et al., 2023). The size and direction of measurement error can vary across devices and studies.
 
-The demographic fields deserve the most caution. `demo_race` describes a student's *parents* and groups White and Asian ancestry together, while `demo_gender` is binary and "reported by their institution." I documented these categories without using them to compare students or highlighting unusual combinations, since pseudonymous data isn't guaranteed to be anonymous.
+The demographic fields also reflect decisions about how to group people. The race field describes students' parents and combines White and Asian ancestry into one category, while the gender field uses two institution-reported categories. I documented those choices without comparing students by demographic group or highlighting unusual combinations of attributes, since participant IDs alone can't guarantee anonymity.
 
-I used Claude (Anthropic) to help with this project. It drafted the variable audit rows from the CMU page and the PNAS methods, extended my audit script, and drafted this essay from my files and the script's output. I checked the figures by rerunning the script and comparing them with the saved output and the paper. *[Allison: before submitting, replace this sentence with what you changed, accepted or rejected, and how you checked it.]*
+I used Claude (Anthropic) to help with this project. Claude drafted the variable audit rows from the CMU repository page and the PNAS methods, extended my audit script to check all 634 records and treat blank cells as missing, and drafted this essay from my files and the script's output. I rewrote the course-units paragraph myself to explain how course units represent only part of academic workload and why they leave out things like deadlines, exams and work shifts. I compared the tracking coverage counts in this essay and my presentation slide with the saved audit output, and checked which counts came from the 75-record sample and which came from the full 634-record dataset. I also compared the full-dataset output with the original paper and confirmed the average of 6 hours 37 minutes of nightly sleep and that about 21% of students averaged under six hours.
 
 ## Conclusion
 
-I started out asking whether a dataset could tell a night owl from a student up late finishing an assignment. It can't, but the more useful finding is how many decisions come before that question. They decide which nights count, which naps are moved to another column, and whether a school's workload is missing. The CMU dataset is careful about its central result, but its meaning lives partly in a methods section most users never open. Reading it one variable at a time is how I found where the student's experience drops out.
+I started with a question about why students stay up late, and I ended up spending more time on which nights the study counted. I can use the file to compare recorded sleep durations, but finding out how those numbers were built took reading the documentation alongside the data. That process helped me see why identical sleep averages can carry different amounts of information, and why a blank course-load field can tell me something about the study itself.
 
 ## Reproducibility and Reuse
 
