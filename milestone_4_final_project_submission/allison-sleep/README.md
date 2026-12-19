@@ -77,7 +77,7 @@ jupyter nbconvert --to notebook --execute notebooks/audit_notebook.ipynb --outpu
 
 ## AI use
 
-I wrote the first draft of the essay and used Claude (Anthropic) and ChatGPT (OpenAI) for feedback on my argument, organization and wording. Claude also drafted a version of the essay during this project, and parts of the opening sections still use its wording. Claude helped draft entries for the variable audit and extend my Python script to check all 634 records. I checked the sleep-tracking coverage counts against the saved audit output and compared two full-dataset results with the original paper: average nightly sleep and the percentage of students who averaged under six hours.
+I wrote the first draft and used Claude and ChatGPT for revision feedback. I kept some of Claude’s wording in the opening sections, and Claude helped draft variable-audit entries and extend my Python script. I checked the sleep-tracking coverage counts against the saved audit output and compared two full-dataset results with the original paper: average nightly sleep and the percentage of students who averaged under six hours.
 
 ## References
 
