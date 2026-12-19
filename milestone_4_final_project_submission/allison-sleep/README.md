@@ -59,7 +59,7 @@ The script never changes the CSV files. It converts blank and whitespace-only ce
 
 ## AI use
 
-Claude (Anthropic) drafted the variable audit rows from the CMU repository page and the PNAS methods, extended the audit script to check all 634 records and treat blank cells as missing, and drafted the essay. I rewrote the essay's course-units paragraph to explain how course units represent only part of academic workload and leave out things like deadlines, exams and work shifts. I compared the coverage counts in the essay and my slide with `output/audit_output.txt`, checking which came from the 75-record sample and which from the full dataset, and confirmed the full-dataset average (6 h 37 min) and the share under six hours (about 21%) against the original paper.
+Claude (Anthropic) drafted the variable audit rows from the CMU repository page and the PNAS methods and extended the audit script to check all 634 records and treat blank cells as missing. Claude also wrote an initial draft of the essay, which gave me a framework and an idea of how to frame my argument. I then rewrote most of the essay in my own words, including the course-units paragraph on how course units represent only part of academic workload and leave out things like deadlines, exams and work shifts. I compared the coverage counts in the essay and my slide with `output/audit_output.txt`, checking which came from the 75-record sample and which from the full dataset, and confirmed the full-dataset average (6 h 37 min) and the share under six hours (about 21%) against the original paper.
 
 ## References
 
